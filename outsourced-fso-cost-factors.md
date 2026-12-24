@@ -30,4 +30,4 @@ Waiting until a few weeks before a review means buying a lot of hours in a hurry
 - Decide which tasks your FSO will keep.
 - Ask about review prep months ahead.
 
-Next: take the [quote checklist](../templates/fso-quote-checklist.md) to your first call.
+Next: take the [quote checklist](/fso-quote-checklist.md) to your first call.
