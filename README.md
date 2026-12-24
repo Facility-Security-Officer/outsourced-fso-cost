@@ -17,20 +17,20 @@ These are planning estimates built from employee pay. They aren't quotes or mark
 
 ## Start here
 
-1. Fill in the [FSO hours worksheet](templates/fso-hours-worksheet.md) to find your weekly hours.
-2. Read [what makes outsourced FSO support cost more](docs/outsourced-fso-cost-factors.md).
-3. Use the [quote checklist](templates/fso-quote-checklist.md) when you talk to a firm.
+1. Fill in the [FSO hours worksheet](/fso-hours-worksheet.md) to find your weekly hours.
+2. Read [what makes outsourced FSO support cost more](/outsourced-fso-cost-factors.md).
+3. Use the [quote checklist](/fso-quote-checklist.md) when you talk to a firm.
 
 ## Guides
 
 | Question | Guide |
 |---|---|
-| How much does a full-time FSO cost? | [Full-time FSO cost](docs/full-time-fso-cost.md) |
-| Is outsourced support cheaper than hiring? | [Outsourced vs. in-house FSO](docs/outsourced-vs-in-house-fso.md) |
-| What raises the price? | [Cost factors](docs/outsourced-fso-cost-factors.md) |
-| Can you outsource the FSO role completely? | [What the rule allows](docs/can-you-outsource-an-fso.md) |
+| How much does a full-time FSO cost? | [Full-time FSO cost](/full-time-fso-cost.md) |
+| Is outsourced support cheaper than hiring? | [Outsourced vs. in-house FSO](/outsourced-vs-in-house-fso.md) |
+| What raises the price? | [Cost factors](/outsourced-fso-cost-factors.md) |
+| Can you outsource the FSO role completely? | [What the rule allows](/can-you-outsource-an-fso.md) |
 | Quick answers | [FAQ](docs/faq.md) |
-| What do the acronyms mean? | [Glossary](docs/glossary.md) |
+| What do the acronyms mean? | [Glossary](/glossary.md) |
 
 ## Who maintains this
 
