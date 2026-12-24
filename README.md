@@ -4,7 +4,7 @@
 
 This repository gives small cleared defense contractors the numbers, a worksheet and a quote checklist to work out their own answer.
 
-![Bar chart of yearly FSO cost: $30,000 at 10 hours a week, $60,000 at 20 hours and $120,000 full time](images/fso-hours-cost.png)
+![Bar chart of yearly FSO cost: $30,000 at 10 hours a week, $60,000 at 20 hours and $120,000 full time](/fso-hours-cost.png)
 
 | FSO hours your program needs | Yearly cost at a full-time FSO's pay |
 |---|---|
