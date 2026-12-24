@@ -33,4 +33,4 @@ This is a ceiling, not a fair price. A small program should come in well below i
 | You're working toward your first facility clearance | You need someone on site full time |
 | Your FSO is new and needs training and backup | You have a large number of cleared employees |
 
-Work out your hours with the [FSO hours worksheet](../templates/fso-hours-worksheet.md).
+Work out your hours with the [FSO hours worksheet](/templates/fso-hours-worksheet.md).
